@@ -1,0 +1,5 @@
+# pnpm workspace 配置文件
+packages:
+  - 'frontend'
+  # 后端项目
+  - 'backend'
